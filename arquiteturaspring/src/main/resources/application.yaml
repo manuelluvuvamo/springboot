@@ -1,3 +1,11 @@
 spring:
   application:
     name: arquiteturaspring
+  main:
+    lazy-initialization: false
+  jpa:
+    show-sql: true
+
+app:
+  config:
+    variavel: ML

@@ -74,3 +74,26 @@ public @interface Aspirado {
 Uma annotation (anotação) no Spring Boot (e no Java) é uma forma de adicionar metadados ao código-fonte. Ela começa com o símbolo de arroba (@) e serve para dar instruções diretas ao framework sobre como tratar uma classe, método, campo ou parâmetro, eliminando a necessidade de arquivos de configuração complexos em XML
 
 
+-------------------------------------------------------------------
+@Autowired -> Injeção de dependência
+
+@Scope -> define para uma Injeção de Dependência: quanto tempo um objecto vai existir, quantas instâncias e se vai guardar estado.
+singleton => Padrão e serve toda a aplicação.
+prototype => Cria uma instância para cada usuário ou requisição.
+request => a instância é criada no início de uma requisição e só existe durante a requisição, não guarda estado. Serve para apps Web.
+session => ligado ao usuário e só existe durante a sessão, guarda estado. Serve para apps Web.
+application => parecido ao session mas se estende para todos os usuários. Serve para apps Web.
+BeanDefinition.SCOPE... / WebApplicationContext.SCOPE...
+
+--------------------------------------------------------------------
+
+Inicialização Lazy de Beans significa que o objecto só será instaciado quando se for usar.
+@Lazy(true/false)
+
+
+-----------------------------------------------------------------------
+
+@EnableConfigurationProperties => ativa a funcionaldiade de criar calsses personalizadas que recebem as propriedades de configuração
+
+@Configuration
+@ConfiguratioProperties(prefix = "app.config")
